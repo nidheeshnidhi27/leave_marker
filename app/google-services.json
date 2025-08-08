@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "450149638359",
+    "project_id": "leavemarker-d0b84",
+    "storage_bucket": "leavemarker-d0b84.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450149638359:android:7a2f4d51a61425a453d092",
+        "android_client_info": {
+          "package_name": "com.example.leavemarker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRzP2p4ZcKKVuRUe_-HwR8fEe5MKAtR0c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
